@@ -1,0 +1,150 @@
+<!-- using DTL (Django Templating Language) to add the css and imgs in the static folder -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vehicle Registration</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+
+    <!-- link to css -->
+    <link rel="stylesheet" href="{% static 'css/reg_vehicle.css' %}" />
+  </head>
+
+  <body>
+    <div class="form-card">
+      <h5 class="fw-bold mb-1">Vehicle Registration</h5>
+      <p class="subtitle">
+        Complete the form below to register a vehicle into the system.
+      </p>
+
+      <form>
+        <!-- DRIVER DETAILS -->
+        <div class="section-title">
+          <i class="bi bi-person"></i> Driver Details
+        </div>
+
+        <div class="row">
+          <div class="col-6 mb-3">
+            <label class="form-label">Driver's Full Name</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter full legal name"
+              required
+            />
+          </div>
+
+          <div class="col-6 mb-3">
+            <label class="form-label">Driver's Email</label>
+            <input
+              type="email"
+              class="form-control"
+              placeholder="email@example.com"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-6 mb-3">
+            <label class="form-label">Contact Number</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="+256 707070707"
+              required
+            />
+          </div>
+
+          <div class="col-6 mb-3">
+            <label class="form-label">NIN Number</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="National ID Number"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- VEHICLE DETAILS -->
+        <div class="section-title">
+          <i class="bi bi-car-front"></i> Vehicle Details
+        </div>
+
+        <div class="row">
+          <div class="col-6 mb-3">
+            <label class="form-label">Vehicle Number Plate</label>
+            <input type="text" class="form-control" placeholder="ABC-000Y" required/>
+          </div>
+
+          <div class="col-6 mb-3">
+            <label class="form-label">Vehicle Type</label>
+            <select class="form-select">
+              <option selected>Sedan</option>
+              <option>SUV</option>
+              <option>Truck</option>
+              <option>Motorcycle</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-6 mb-3">
+            <label class="form-label">Vehicle Brand</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Toyota, Mercedes, BMW,..."
+              required
+            />
+          </div>
+
+          <div class="col-6 mb-3">
+            <label class="form-label">Vehicle Color</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Midnight Blue"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- PARKING SCHEDULE -->
+        <div class="section-title">
+          <i class="bi bi-clock"></i> Parking Schedule
+        </div>
+
+        <div class="row">
+          <div class="col-6 mb-3">
+            <label class="form-label">Arrival Date & Time</label>
+            <input type="datetime-local" class="form-control" required/>
+          </div>
+
+          <div class="col-6 mb-3">
+            <label class="form-label">Estimated Departure</label>
+            <input type="datetime-local" class="form-control" required/>
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-register">
+          <i class="bi bi-person-plus"></i> Register Vehicle
+        </button>
+      </form>
+    </div>
+  </body>
+</html>

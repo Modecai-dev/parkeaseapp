@@ -1,0 +1,91 @@
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 460px;
+}
+
+.card-custom {
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    border: none;
+}
+
+.plate-number {
+    background: #eef2f7;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 15px;
+}
+
+.amount {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+}
+
+.small-label {
+    font-size: 12px;
+    color: #6c757d;
+}
+
+.info-section {
+    font-size: 13px;
+}
+
+.info-section h6 {
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    color: #6c757d;
+}
+
+.form-control {
+    border-radius: 8px;
+    font-size: 13px;
+    padding: 6px 10px;
+}
+
+.gender-btn {
+    border-radius: 8px;
+    font-size: 13px;
+    padding: 6px;
+}
+
+.btn-primary {
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.footer-links {
+    font-size: 12px;
+}
+
+.terminal-status {
+    font-size: 11px;
+}
+
+.terminal-online {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.terminal-connected {
+    color: #6c757d;
+}
+
+hr {
+    margin: 10px 0;
+}

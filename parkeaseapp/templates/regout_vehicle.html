@@ -1,0 +1,102 @@
+<!-- using DTL (Django Templating Language) to add the css and imgs in the static folder -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehicle Exit Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- link to css -->
+    <link rel="stylesheet" href="{% static 'css/regout_vechile.css' %}">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <!-- Header -->
+    <div class="text-center mb-3">
+        <h5 class="fw-bold mb-1">Vehicle Exit Registration</h5>
+        <p class="text-muted small mb-0">
+            Verify Ugandan license plates to retrieve detailed information.
+        </p>
+    </div>
+
+    <!-- Main Card -->
+    <div class="card card-custom p-3">
+
+        <!-- Plate Number -->
+        <div class="text-center mb-3">
+            <div class="plate-number">UBK 123 A</div>
+        </div>
+
+        <!-- Entry & Exit & Amount -->
+        <div class="row text-center mb-3">
+            <div class="col">
+                <div class="small-label">Entry Time</div>
+                <div class="fw-semibold small">09:35 AM</div>
+                <div class="small-label">Feb 25, 2026</div>
+            </div>
+
+            <div class="col">
+                <div class="small-label">Exit Time</div>
+                <div class="fw-semibold small">12:10 PM</div>
+                <div class="small-label">Feb 25, 2026</div>
+            </div>
+
+            <div class="col">
+                <div class="small-label">Amount</div>
+                <div class="amount">UGX 15,000</div>
+                <div class="small-label">Parking Fee</div>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Vehicle Information -->
+        <div class="info-section">
+
+            <h6>RECEIVER INFORMATION</h6>
+
+            <div class="mb-2">
+                <input type="text" class="form-control" placeholder="Full Legal Name">
+            </div>
+
+            <div class="row">
+                <div class="col-6 mb-2">
+                    <input type="text" class="form-control" placeholder="Phone Number">
+                </div>
+                <div class="col-6 mb-2">
+                    <input type="text" class="form-control" placeholder="ID Number">
+                </div>
+            </div>
+
+            <h6>GENDER</h6>
+
+            <div class="d-flex gap-2 mb-3">
+                <button class="btn btn-outline-secondary gender-btn w-100">Male</button>
+                <button class="btn btn-outline-secondary gender-btn w-100">Female</button>
+            </div>
+
+            <!-- Complete Exit Button -->
+            <div class="d-grid">
+                <button class="btn btn-primary">Complete Exit</button>
+            </div>
+
+        </div>
+
+        <!-- Footer Links -->
+        <div class="text-center mt-3 footer-links">
+            <a href="#" class="text-decoration-none me-3">Print Receipt</a>
+            <a href="#" class="text-decoration-none">Adjust Exit Info</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

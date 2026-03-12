@@ -1,0 +1,112 @@
+<!-- using DTL (Django Templating Language) to add the css and imgs in the static folder -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Link to css -->
+    <link rel="stylesheet" href="{% static 'css/reg_person.css' %}" />
+  </head>
+
+  <body>
+    <div class="register-card">
+      <h5 class="fw-bold mb-1">Create Account</h5>
+      <p class="subtitle">
+        Join ParkEase today to manage your parking efficiently.
+      </p>
+
+      <form>
+        <!-- Full name && Username -->
+        <div class="row">
+          <div class="col-6 mb-3">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="John Doe" required/>
+          </div>
+
+          <div class="col-6 mb-3">
+            <label class="form-label">Username</label>
+            <input type="text" class="form-control" placeholder="johndoe123" required/>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label class="form-label">Email Address</label>
+          <input
+            type="email"
+            class="form-control"
+            placeholder="email@example.com"
+            required
+          />
+        </div>
+
+        <!-- Phone && Age -->
+        <div class="row">
+          <div class="col-6 mb-3">
+            <label class="form-label">Phone Number</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="+256 707070707"
+              required
+            />
+          </div>
+
+          <div class="col-6 mb-3">
+            <label class="form-label">Age</label>
+            <input type="number" class="form-control" placeholder="25" required/>
+          </div>
+        </div>
+
+        <!-- Role -->
+        <div class="mb-3">
+          <label class="form-label">Role</label>
+          <select class="form-select">
+            <option selected>Attendant</option>
+            <option>Admin</option>
+            <option>Manager</option>
+          </select>
+        </div>
+
+        <!-- Password && Confirm -->
+        <div class="row">
+          <div class="col-6 mb-3">
+            <label class="form-label">Password</label>
+            <input
+              type="password"
+              class="form-control"
+              placeholder="&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;"
+              required
+            />
+          </div>
+
+          <div class="col-6 mb-3">
+            <label class="form-label">Confirm Password</label>
+            <input
+              type="password"
+              class="form-control"
+              placeholder="&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;"
+              required
+            />
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-register">Register</button>
+      </form>
+
+      <!-- <div class="bottom-text">
+Already have an account?
+<a href="#">Log in here</a>
+</div> -->
+    </div>
+  </body>
+</html>

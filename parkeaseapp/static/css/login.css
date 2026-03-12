@@ -1,0 +1,63 @@
+/* center page */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#ced9e4;
+    font-family:Arial, sans-serif;
+}
+
+/* login card */
+.form{
+    width:350px;
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* header area */
+.header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+/* blue square logo */
+.logo-box{
+    width:50px;
+    height:50px;
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:12px;
+    margin:0 auto 10px auto;
+    font-size:22px;
+}
+
+/* app name */
+.app-name{
+    font-weight:600;
+    font-size:20px;
+}
+
+/* subtitle */
+.subtitle{
+    font-size:13px;
+    color:gray;
+}
+
+/* input styling */
+.input-group-text{
+    background:#f1f3f5;
+    border-radius:8px 0 0 8px;
+}
+
+/* login button */
+.btn-login{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+}
